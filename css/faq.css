@@ -1,0 +1,259 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.page0{  
+    width: 100%;
+    height: 6vh;
+  }
+  .p{
+    display: flex;
+}
+.headicon{
+  /* border: 1px solid black; */
+  width: 50%;
+  height: 6vh;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.headicon,.brand,#brandname icon-icon{
+    color:black;
+    font-size: x-large;
+    text-transform:uppercase;
+  }
+  .headicon #brandname {
+    /* border: 1px solid black; */
+    display:flex ;
+    justify-content: space-between;
+    width: 18%;
+    height: 4vh;  
+    cursor: pointer;
+  }
+  .headicon #brandname :hover{
+    color: green;
+    transition: 2s;
+  }
+  .headdiscripation{
+    /* border: 1px solid black; */
+   
+    width: 50%;
+    height: 6vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+  .headdiscripation p,li{
+    font-size:large;
+    list-style: none;
+    cursor: pointer;
+  }
+  li:hover{
+    color: green;
+    transition: 2s;
+    
+  }
+  .page{
+    /* border: 1px solid rgb(15, 179, 56);  */
+  
+    background-color: black;
+    width: 100%;
+    height: 10vh;
+    justify-content: space-between;
+  }
+  #navbar{
+    
+    width: auto;
+    height: auto;
+  }
+  .name{
+    /* border: 1px solid rgb(250, 244, 245);  */
+    width: 50%;
+    height: 10vh;
+    display: flex;
+    color: white;
+    padding-top: 1.7em;
+    
+  }
+  #navcontent {
+    /* border: 1px solid black; */
+    
+    width: 50%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 50%;
+    margin-top: -4.65em;
+
+}
+#navcontent ul{
+    width:80%;
+    height: 5vh;
+    display: flex;
+    justify-content: space-evenly;
+}
+#navcontent li{
+    /* border: 1px solid yellow; */
+    border-radius: 10px;
+    width:6em;
+    cursor: pointer;
+}
+#navcontent li :hover{
+     color: green;
+    transition: 2s;
+    
+}
+#navcontent li a{
+    list-style: none;
+    text-decoration: none;
+    color:white;
+}
+#navcontenticon {
+    width:20%;
+    height: 5vh;
+    font-size: larger;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+    color: white;
+}
+#navcontenticon :hover{
+     color: green;
+    transition: 2s;
+}
+#navcontenticon span{
+    border-radius: 10px;
+    width:45%;
+    height: 5vh;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #222;
+  background-color: #f4f4f4;
+}
+
+/* === FAQ MAIN SECTION === */
+.faq-main {
+  width: 100%;
+  min-height: 100vh;
+  padding: 4em 2em;
+  background-color: #ffffff;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  background-color: black;
+}
+
+.faq-container {
+  max-width: 1200px;
+  width: 100%;
+  
+}
+
+.faq-header {
+  margin-bottom: 3em;
+  max-width: 600px;
+}
+
+.faq-header h1 {
+  font-size: 3em;
+  margin-bottom: 0.5em;
+  color:white;
+}
+
+.faq-header p {
+  font-size: 1.2em;
+  color:white;
+  line-height: 1.5;
+}
+
+/* === FAQ BOXES === */
+.faq-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em;
+  margin-top: 9.5em;
+  margin-left: 4em;
+}
+
+.faq-box {
+  flex: 1 1 30%;
+  background-color: #e9e9e9;
+  padding: 2em;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+}
+
+.faq-box:hover {
+  background-color: #d4ffd4;
+  transform: translateY(-5px);
+}
+
+.faq-box h3 {
+  margin-bottom: 1em;
+  color: #006400;
+}
+
+.faq-box p {
+  font-size: 1em;
+  color: #333;
+  line-height: 1.4;
+}
+
+/* === FOOTER SECTION === */
+.faq-footer {
+  background-color: #111;
+  color: white;
+  padding: 2em 1em;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.footer-links {
+  margin-top: 1em;
+}
+
+.footer-links a {
+  color: #ccc;
+  margin: 0 1em;
+  text-decoration: none;
+  font-size: 0.95em;
+}
+
+.footer-links a:hover {
+  color: limegreen;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .page{
+    display: none;
+  }
+  .faq-boxes {
+    flex-direction: column;
+  }
+  .faq-boxes{
+    margin-left: 0;
+  }
+
+  .faq-box {
+    flex: 1 1 100%;
+    
+  }
+
+  .faq-header h1 {
+    font-size: 2.2em;
+  }
+
+  .faq-header p {
+    font-size: 1em;
+  }
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/account.css">
+</head>
+<body>
+    <script src="./script/account.js"></script>
+    <div class="form-container">
+       <h2>Join Our Football Community</h2>
+        <form id="footballForm" onsubmit="return validateForm()">
+    <div class="form-group">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name">
+      <small class="error" id="nameError"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="Enter your email">
+      <small class="error" id="emailError"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Phone Number</label>
+      <input type="text" id="phone" placeholder="Enter your phone number">
+      <small class="error" id="phoneError"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="player">Favorite Football Player</label>
+      <input type="text" id="player" placeholder="e.g. Lionel Messi">
+      <small class="error" id="playerError"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="message">Why You Love Football?</label>
+      <textarea id="message" rows="4" placeholder="Share your thoughts..."></textarea>
+      <small class="error" id="messageError"></small>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+</div>
+
+    
+</body>
+</html>

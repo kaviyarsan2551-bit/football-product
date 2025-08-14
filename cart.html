@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="./css/cart.css" />
+</head>
+<body>
+    
+
+  <div class="cart-container">
+
+    <h1 class="cart-title">Your Shopping Cart</h1>
+
+    <!-- Cart Items -->
+    <div class="cart-items">
+      
+      <!-- Cart Item 1 -->
+      <div class="cart-item">
+        <img src="./image/img4.avif" alt="Product 1" class="item-image"/>
+        <div class="item-details">
+          <h2>Soccer Ball</h2>
+          <p>$30.00</p>
+          <label>Qty:
+            <input type="number" value="1" min="1" class="quantity"/>
+          </label>
+          <button class="remove-btn">Remove</button>
+        </div>
+      </div>
+
+      <!-- Cart Item 2 -->
+      <div class="cart-item">
+        <img src="./image/img5.avif" alt="Product 2" class="item-image"/>
+        <div class="item-details">
+          <h2>Soccer Jersey</h2>
+          <p>$45.00</p>
+          <label>Qty:
+            <input type="number" value="2" min="1" class="quantity"/>
+          </label>
+          <button class="remove-btn">Remove</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Cart Summary -->
+    <div class="cart-summary">
+      <h3>Cart Total</h3>
+      <p>Subtotal: $120.00</p>
+      <p>Shipping: $10.00</p>
+      <hr>
+      <h2>Total: $130.00</h2>
+      <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+
+  </div>
+
+</body>
+</html>

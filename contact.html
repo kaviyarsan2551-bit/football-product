@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Page</title>
+  <link rel="stylesheet" href="./css/contact.css" />
+</head>
+<body>
+     <div class="g">
+        <div class="page0">
+          <div class="p">
+            <div class="headicon">
+                <div class="brand">
+                    <h1>elite</h1>
+                </div>
+                <div id="brandname">
+                    <!-- <ion-icon name="laptop"></ion-icon><hr>
+                    <ion-icon name="phone-portrait"></ion-icon> -->
+                </div>
+            </div>
+             <div class="headdiscripation">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elite <li>Read More <hr></li></p>
+             </div>
+          </div>
+              <div class="page">
+                 <div id="navbar">
+                        <div class="name">
+                           <h2>Goal DeTeers Ltd.</h2>
+                        </div>
+                            <div id="navcontent">
+                                <ul>
+                                   <li><a href="./intex.html">Shop All</a></li>
+                                    <li><a href="./about.html">About Us</a></li>
+                                    <li><a href="./faq.html">FAQ</a></li>
+                                    <li><a href="./contact.html">Contact</a></li>
+                                </ul>
+                                <div id="navcontenticon">
+                                    <!-- <ion-icon name="person"></ion-icon> -->
+                                    <span>account</span>
+                                    <ion-icon name="cart"></ion-icon>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                 </div>
+    
+
+  <!-- Contact Section -->
+  <div class="contact-page">
+    <div class="contact-left">
+      <img src="./image/img10.avif" alt="Contact Us Image" />
+    </div>
+
+    <div class="contact-right">
+      <h1>Contact Us</h1>
+      <form id="contactForm" onsubmit="return validateForm()">
+        <div class="form-row">
+          <input type="text" placeholder="First Name" id="firstName" required />
+          <input type="text" placeholder="Last Name" id="lastName" required />
+        </div>
+        <input type="email" placeholder="Email" id="email" required />
+        <textarea placeholder="Your Message" id="message" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-content">
+      <h3>Goal DeTeers Ltd.</h3>
+      <p>Email: info@goal.com | Phone: 123-456-7890</p>
+      <p>&copy; 2025 Goal DeTeers Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function validateForm() {
+      const firstName = document.getElementById("firstName").value.trim();
+      const lastName = document.getElementById("lastName").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      if (!firstName || !lastName || !email || !message) {
+        alert("Please fill in all fields.");
+        return false;
+      }
+
+      // Simple email validation
+      const emailRegex = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+      if (!emailRegex.test(email)) {
+        alert("Please enter a valid email address.");
+        return false;
+      }
+
+      alert("Form submitted successfully!");
+      return true;
+    }
+  </script>
+
+</body>
+</html>

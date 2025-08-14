@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f4f4;
+  padding: 2em;
+}
+
+.cart-container {
+  max-width: 1200px;
+  margin: auto;
+  width: 50%;
+  background-color: white;
+  padding: 2em;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.cart-title {
+  font-size: 2.5em;
+  margin-bottom: 1em;
+  color: #333;
+  text-align: center;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+}
+
+.cart-item {
+  display: flex;
+  background-color: #fafafa;
+  padding: 1em;
+  border-radius: 8px;
+  align-items: center;
+  gap: 1.5em;
+}
+
+.item-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.item-details {
+  flex: 1;
+}
+
+.item-details h2 {
+  font-size: 1.2em;
+  margin-bottom: 0.5em;
+  color: #444;
+}
+
+.item-details p {
+  margin-bottom: 0.5em;
+  font-weight: bold;
+}
+
+.item-details label {
+  display: inline-block;
+  margin-bottom: 0.5em;
+}
+
+.quantity {
+  width: 60px;
+  padding: 5px;
+  margin-left: 5px;
+}
+
+.remove-btn {
+  background-color: #ff4d4d;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background-color: #e60000;
+}
+
+.cart-summary {
+  margin-top: 3em;
+  padding: 2em;
+  background-color: #f9f9f9;
+  border-top: 2px solid #ddd;
+  border-radius: 10px;
+}
+
+.cart-summary h3 {
+  font-size: 1.5em;
+  margin-bottom: 1em;
+}
+
+.cart-summary p, .cart-summary h2 {
+  font-size: 1.1em;
+  margin: 0.5em 0;
+}
+
+.checkout-btn {
+  margin-top: 1.5em;
+  width: 100%;
+  padding: 1em;
+  font-size: 1em;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.checkout-btn:hover {
+  background-color: darkgreen;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .cart-container{
+        width: 100%;
+    }
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .item-image {
+    width: 100%;
+    height: auto;
+  }
+
+  .quantity {
+    width: 100%;
+  }
+
+  .checkout-btn {
+    font-size: 1.2em;
+  }
+}
